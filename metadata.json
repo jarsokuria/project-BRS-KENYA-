@@ -1,0 +1,8 @@
+{
+  "name": "BizRegister Kenya",
+  "description": "Online Business Registration and Management System inspired by Kenya's Business Registration Service (BRS) for public applicants, government officers, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
